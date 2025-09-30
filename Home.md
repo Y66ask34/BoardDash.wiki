@@ -26,6 +26,8 @@
 
 * Qt/C++ [(original)](https://www.qt.io)
 * PostgreSQL [(original)](https://www.postgresql.org)
+* QtDesigner (см. QtIO)
+
 
 <div align="center">
 
@@ -34,3 +36,5 @@
 </div>
 
 * Чистая мотивация
+
+Для дополнительной информации см. README.md
